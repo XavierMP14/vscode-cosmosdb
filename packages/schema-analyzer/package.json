@@ -53,8 +53,8 @@
   },
   "devDependencies": {
     "@types/json-schema": "^7.0.15",
-    "mongodb": "^6.16.0",
-    "vitest": "^4.1.0"
+    "mongodb": "^7.10.0",
+    "vitest": "^4.1.12"
   },
   "engines": {
     "node": ">=22"
